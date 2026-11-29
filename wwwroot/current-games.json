@@ -1,21 +1,21 @@
 {
   "games": [
     {
-      "gameNumber": 1988,
-      "word": "WOOZY",
-      "date": "11/28/2026",
-      "hints": {
-        "synonym": "dizzy",
-        "haiku": "The room starts to spin / Equilibrium lost now / Something isn't right"
-      }
-    },
-    {
       "gameNumber": 1989,
       "word": "PEONY",
       "date": "11/29/2026",
       "hints": {
         "synonym": "Flower",
         "haiku": "Lush bloom opens full / Pink and fragrant garden star / Beauty brief but bright"
+      }
+    },
+    {
+      "gameNumber": 1990,
+      "word": "WORTH",
+      "date": "11/30/2026",
+      "hints": {
+        "synonym": "value",
+        "haiku": "What does this cost you / Not in money but in care / Meaning measured deep"
       }
     }
   ],
@@ -318,6 +318,7 @@
     "TENSE",
     "SHEAF",
     "WOOZY",
-    "PEONY"
+    "PEONY",
+    "WORTH"
   ]
 }

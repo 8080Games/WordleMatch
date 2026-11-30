@@ -1,21 +1,21 @@
 {
   "games": [
     {
-      "gameNumber": 1989,
-      "word": "PEONY",
-      "date": "11/29/2026",
-      "hints": {
-        "synonym": "Flower",
-        "haiku": "Lush bloom opens full / Pink and fragrant garden star / Beauty brief but bright"
-      }
-    },
-    {
       "gameNumber": 1990,
       "word": "WORTH",
       "date": "11/30/2026",
       "hints": {
         "synonym": "value",
         "haiku": "What does this cost you / Not in money but in care / Meaning measured deep"
+      }
+    },
+    {
+      "gameNumber": 1991,
+      "word": "SAUCE",
+      "date": "12/1/2026",
+      "hints": {
+        "synonym": "gravy",
+        "haiku": "Liquid brings the flavor / What was dry now slides down smooth / The dish made complete"
       }
     }
   ],
@@ -319,6 +319,7 @@
     "SHEAF",
     "WOOZY",
     "PEONY",
-    "WORTH"
+    "WORTH",
+    "SAUCE"
   ]
 }

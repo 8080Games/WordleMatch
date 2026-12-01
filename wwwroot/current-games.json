@@ -1,21 +1,21 @@
 {
   "games": [
     {
-      "gameNumber": 1990,
-      "word": "WORTH",
-      "date": "11/30/2026",
-      "hints": {
-        "synonym": "value",
-        "haiku": "What does this cost you / Not in money but in care / Meaning measured deep"
-      }
-    },
-    {
       "gameNumber": 1991,
       "word": "SAUCE",
       "date": "12/1/2026",
       "hints": {
         "synonym": "gravy",
         "haiku": "Liquid brings the flavor / What was dry now slides down smooth / The dish made complete"
+      }
+    },
+    {
+      "gameNumber": 1992,
+      "word": "DORKY",
+      "date": "12/2/2026",
+      "hints": {
+        "synonym": "Awkward",
+        "haiku": "Socially ungainly / Nerdy in endearing way / Uncool but charming"
       }
     }
   ],
@@ -320,6 +320,7 @@
     "WOOZY",
     "PEONY",
     "WORTH",
-    "SAUCE"
+    "SAUCE",
+    "DORKY"
   ]
 }

@@ -1,21 +1,21 @@
 {
   "games": [
     {
-      "gameNumber": 1991,
-      "word": "SAUCE",
-      "date": "12/1/2026",
-      "hints": {
-        "synonym": "gravy",
-        "haiku": "Liquid brings the flavor / What was dry now slides down smooth / The dish made complete"
-      }
-    },
-    {
       "gameNumber": 1992,
       "word": "DORKY",
       "date": "12/2/2026",
       "hints": {
         "synonym": "Awkward",
         "haiku": "Socially ungainly / Nerdy in endearing way / Uncool but charming"
+      }
+    },
+    {
+      "gameNumber": 1993,
+      "word": "RADAR",
+      "date": "12/3/2026",
+      "hints": {
+        "synonym": "detection",
+        "haiku": "Invisible eyes / Seeing what cannot be seen / Distance reports in"
       }
     }
   ],
@@ -321,6 +321,7 @@
     "PEONY",
     "WORTH",
     "SAUCE",
-    "DORKY"
+    "DORKY",
+    "RADAR"
   ]
 }

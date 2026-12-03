@@ -1,21 +1,21 @@
 {
   "games": [
     {
-      "gameNumber": 1992,
-      "word": "DORKY",
-      "date": "12/2/2026",
-      "hints": {
-        "synonym": "Awkward",
-        "haiku": "Socially ungainly / Nerdy in endearing way / Uncool but charming"
-      }
-    },
-    {
       "gameNumber": 1993,
       "word": "RADAR",
       "date": "12/3/2026",
       "hints": {
         "synonym": "detection",
         "haiku": "Invisible eyes / Seeing what cannot be seen / Distance reports in"
+      }
+    },
+    {
+      "gameNumber": 1994,
+      "word": "FIGHT",
+      "date": "12/4/2026",
+      "hints": {
+        "synonym": "battle",
+        "haiku": "Fists or words or will / The struggle defines the self / Stand for something now"
       }
     }
   ],
@@ -322,6 +322,7 @@
     "WORTH",
     "SAUCE",
     "DORKY",
-    "RADAR"
+    "RADAR",
+    "FIGHT"
   ]
 }

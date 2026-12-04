@@ -1,21 +1,21 @@
 {
   "games": [
     {
-      "gameNumber": 1993,
-      "word": "RADAR",
-      "date": "12/3/2026",
-      "hints": {
-        "synonym": "detection",
-        "haiku": "Invisible eyes / Seeing what cannot be seen / Distance reports in"
-      }
-    },
-    {
       "gameNumber": 1994,
       "word": "FIGHT",
       "date": "12/4/2026",
       "hints": {
         "synonym": "battle",
         "haiku": "Fists or words or will / The struggle defines the self / Stand for something now"
+      }
+    },
+    {
+      "gameNumber": 1995,
+      "word": "CRESS",
+      "date": "12/5/2026",
+      "hints": {
+        "synonym": "plant",
+        "haiku": "Peppery and fresh / Small leaves pack a potent bite / Gardens yield surprise"
       }
     }
   ],
@@ -323,6 +323,7 @@
     "SAUCE",
     "DORKY",
     "RADAR",
-    "FIGHT"
+    "FIGHT",
+    "CRESS"
   ]
 }

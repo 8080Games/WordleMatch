@@ -1,21 +1,21 @@
 {
   "games": [
     {
-      "gameNumber": 1994,
-      "word": "FIGHT",
-      "date": "12/4/2026",
-      "hints": {
-        "synonym": "battle",
-        "haiku": "Fists or words or will / The struggle defines the self / Stand for something now"
-      }
-    },
-    {
       "gameNumber": 1995,
       "word": "CRESS",
       "date": "12/5/2026",
       "hints": {
         "synonym": "plant",
         "haiku": "Peppery and fresh / Small leaves pack a potent bite / Gardens yield surprise"
+      }
+    },
+    {
+      "gameNumber": 1996,
+      "word": "RALLY",
+      "date": "12/6/2026",
+      "hints": {
+        "synonym": "gather",
+        "haiku": "The crowd finds its voice / Together louder than apart / Numbers make the point"
       }
     }
   ],
@@ -324,6 +324,7 @@
     "DORKY",
     "RADAR",
     "FIGHT",
-    "CRESS"
+    "CRESS",
+    "RALLY"
   ]
 }

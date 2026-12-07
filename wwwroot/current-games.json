@@ -1,21 +1,21 @@
 {
   "games": [
     {
-      "gameNumber": 1996,
-      "word": "RALLY",
-      "date": "12/6/2026",
-      "hints": {
-        "synonym": "gather",
-        "haiku": "The crowd finds its voice / Together louder than apart / Numbers make the point"
-      }
-    },
-    {
       "gameNumber": 1997,
       "word": "DIODE",
       "date": "12/7/2026",
       "hints": {
         "synonym": "component",
         "haiku": "Current flows one way / The small part keeps order true / Circuits obey laws"
+      }
+    },
+    {
+      "gameNumber": 1998,
+      "word": "SMOKY",
+      "date": "12/8/2026",
+      "hints": {
+        "synonym": "hazy",
+        "haiku": "Vision dims with gray / Fire left its signature here / Lungs feel the thickness"
       }
     }
   ],
@@ -326,6 +326,7 @@
     "FIGHT",
     "CRESS",
     "RALLY",
-    "DIODE"
+    "DIODE",
+    "SMOKY"
   ]
 }

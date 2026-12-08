@@ -1,21 +1,21 @@
 {
   "games": [
     {
-      "gameNumber": 1997,
-      "word": "DIODE",
-      "date": "12/7/2026",
-      "hints": {
-        "synonym": "component",
-        "haiku": "Current flows one way / The small part keeps order true / Circuits obey laws"
-      }
-    },
-    {
       "gameNumber": 1998,
       "word": "SMOKY",
       "date": "12/8/2026",
       "hints": {
         "synonym": "hazy",
         "haiku": "Vision dims with gray / Fire left its signature here / Lungs feel the thickness"
+      }
+    },
+    {
+      "gameNumber": 1999,
+      "word": "QUIET",
+      "date": "12/9/2026",
+      "hints": {
+        "synonym": "Silent",
+        "haiku": "Stillness settles down / Even heartbeats seem too loud / Peace in empty sound"
       }
     }
   ],
@@ -327,6 +327,7 @@
     "CRESS",
     "RALLY",
     "DIODE",
-    "SMOKY"
+    "SMOKY",
+    "QUIET"
   ]
 }

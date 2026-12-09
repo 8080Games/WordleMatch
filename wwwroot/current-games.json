@@ -1,21 +1,21 @@
 {
   "games": [
     {
-      "gameNumber": 1998,
-      "word": "SMOKY",
-      "date": "12/8/2026",
-      "hints": {
-        "synonym": "hazy",
-        "haiku": "Vision dims with gray / Fire left its signature here / Lungs feel the thickness"
-      }
-    },
-    {
       "gameNumber": 1999,
       "word": "QUIET",
       "date": "12/9/2026",
       "hints": {
         "synonym": "Silent",
         "haiku": "Stillness settles down / Even heartbeats seem too loud / Peace in empty sound"
+      }
+    },
+    {
+      "gameNumber": 2000,
+      "word": "SAPPY",
+      "date": "12/10/2026",
+      "hints": {
+        "synonym": "sentimental",
+        "haiku": "Tears at the sad parts / Heart worn out on the sleeve / Feeling all the feels"
       }
     }
   ],
@@ -328,6 +328,7 @@
     "RALLY",
     "DIODE",
     "SMOKY",
-    "QUIET"
+    "QUIET",
+    "SAPPY"
   ]
 }

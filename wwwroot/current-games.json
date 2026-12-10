@@ -1,21 +1,21 @@
 {
   "games": [
     {
-      "gameNumber": 1999,
-      "word": "QUIET",
-      "date": "12/9/2026",
-      "hints": {
-        "synonym": "Silent",
-        "haiku": "Stillness settles down / Even heartbeats seem too loud / Peace in empty sound"
-      }
-    },
-    {
       "gameNumber": 2000,
       "word": "SAPPY",
       "date": "12/10/2026",
       "hints": {
         "synonym": "sentimental",
         "haiku": "Tears at the sad parts / Heart worn out on the sleeve / Feeling all the feels"
+      }
+    },
+    {
+      "gameNumber": 2001,
+      "word": "ZILCH",
+      "date": "12/11/2026",
+      "hints": {
+        "synonym": "Nothing",
+        "haiku": "Zero and none / Absolutely nothing / Complete absence"
       }
     }
   ],
@@ -329,6 +329,7 @@
     "DIODE",
     "SMOKY",
     "QUIET",
-    "SAPPY"
+    "SAPPY",
+    "ZILCH"
   ]
 }

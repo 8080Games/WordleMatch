@@ -1,21 +1,21 @@
 {
   "games": [
     {
-      "gameNumber": 2001,
-      "word": "ZILCH",
-      "date": "12/11/2026",
-      "hints": {
-        "synonym": "Nothing",
-        "haiku": "Zero and none / Absolutely nothing / Complete absence"
-      }
-    },
-    {
       "gameNumber": 2002,
       "word": "AGAVE",
       "date": "12/12/2026",
       "hints": {
         "synonym": "Succulent",
         "haiku": "Desert plant waits / Tequila's patient mother / Spiky leaves hold sweet"
+      }
+    },
+    {
+      "gameNumber": 2003,
+      "word": "REMAP",
+      "date": "12/13/2026",
+      "hints": {
+        "synonym": "Redirect",
+        "haiku": "Route changed new / Controls reassigned / Boundaries redrawn"
       }
     }
   ],
@@ -331,6 +331,7 @@
     "QUIET",
     "SAPPY",
     "ZILCH",
-    "AGAVE"
+    "AGAVE",
+    "REMAP"
   ]
 }

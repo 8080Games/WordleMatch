@@ -1,21 +1,21 @@
 {
   "games": [
     {
-      "gameNumber": 2003,
-      "word": "REMAP",
-      "date": "12/13/2026",
-      "hints": {
-        "synonym": "Redirect",
-        "haiku": "Route changed new / Controls reassigned / Boundaries redrawn"
-      }
-    },
-    {
       "gameNumber": 2004,
       "word": "VISTA",
       "date": "12/14/2026",
       "hints": {
         "synonym": "view",
         "haiku": "The panorama spreads / Eyes cannot hold it all in / Beauty in the distance"
+      }
+    },
+    {
+      "gameNumber": 2005,
+      "word": "AFIRE",
+      "date": "12/15/2026",
+      "hints": {
+        "synonym": "burning",
+        "haiku": "The hillside glows bright / Orange tongues lick the night sky / Ashes drift like snow"
       }
     }
   ],
@@ -333,6 +333,7 @@
     "ZILCH",
     "AGAVE",
     "REMAP",
-    "VISTA"
+    "VISTA",
+    "AFIRE"
   ]
 }

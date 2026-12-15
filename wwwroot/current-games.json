@@ -1,21 +1,21 @@
 {
   "games": [
     {
-      "gameNumber": 2004,
-      "word": "VISTA",
-      "date": "12/14/2026",
-      "hints": {
-        "synonym": "view",
-        "haiku": "The panorama spreads / Eyes cannot hold it all in / Beauty in the distance"
-      }
-    },
-    {
       "gameNumber": 2005,
       "word": "AFIRE",
       "date": "12/15/2026",
       "hints": {
         "synonym": "burning",
         "haiku": "The hillside glows bright / Orange tongues lick the night sky / Ashes drift like snow"
+      }
+    },
+    {
+      "gameNumber": 2006,
+      "word": "LAYUP",
+      "date": "12/16/2026",
+      "hints": {
+        "synonym": "Shot",
+        "haiku": "Easy basket made / Close range scoring attempt / Simple point achieved"
       }
     }
   ],
@@ -334,6 +334,7 @@
     "AGAVE",
     "REMAP",
     "VISTA",
-    "AFIRE"
+    "AFIRE",
+    "LAYUP"
   ]
 }

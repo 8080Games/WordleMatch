@@ -1,21 +1,21 @@
 {
   "games": [
     {
-      "gameNumber": 2005,
-      "word": "AFIRE",
-      "date": "12/15/2026",
-      "hints": {
-        "synonym": "burning",
-        "haiku": "The hillside glows bright / Orange tongues lick the night sky / Ashes drift like snow"
-      }
-    },
-    {
       "gameNumber": 2006,
       "word": "LAYUP",
       "date": "12/16/2026",
       "hints": {
         "synonym": "Shot",
         "haiku": "Easy basket made / Close range scoring attempt / Simple point achieved"
+      }
+    },
+    {
+      "gameNumber": 2007,
+      "word": "VROOM",
+      "date": "12/17/2026",
+      "hints": {
+        "synonym": "Sound",
+        "haiku": "Engine revs loud / Acceleration noise / Speed announced"
       }
     }
   ],
@@ -335,6 +335,7 @@
     "REMAP",
     "VISTA",
     "AFIRE",
-    "LAYUP"
+    "LAYUP",
+    "VROOM"
   ]
 }

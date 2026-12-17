@@ -1,21 +1,21 @@
 {
   "games": [
     {
-      "gameNumber": 2006,
-      "word": "LAYUP",
-      "date": "12/16/2026",
-      "hints": {
-        "synonym": "Shot",
-        "haiku": "Easy basket made / Close range scoring attempt / Simple point achieved"
-      }
-    },
-    {
       "gameNumber": 2007,
       "word": "VROOM",
       "date": "12/17/2026",
       "hints": {
         "synonym": "Sound",
         "haiku": "Engine revs loud / Acceleration noise / Speed announced"
+      }
+    },
+    {
+      "gameNumber": 2008,
+      "word": "TREAD",
+      "date": "12/18/2026",
+      "hints": {
+        "synonym": "step",
+        "haiku": "Foot falls on the ground / Each impact leaves its small mark / The path is made by walking"
       }
     }
   ],
@@ -336,6 +336,7 @@
     "VISTA",
     "AFIRE",
     "LAYUP",
-    "VROOM"
+    "VROOM",
+    "TREAD"
   ]
 }

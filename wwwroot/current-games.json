@@ -1,21 +1,21 @@
 {
   "games": [
     {
-      "gameNumber": 2007,
-      "word": "VROOM",
-      "date": "12/17/2026",
-      "hints": {
-        "synonym": "Sound",
-        "haiku": "Engine revs loud / Acceleration noise / Speed announced"
-      }
-    },
-    {
       "gameNumber": 2008,
       "word": "TREAD",
       "date": "12/18/2026",
       "hints": {
         "synonym": "step",
         "haiku": "Foot falls on the ground / Each impact leaves its small mark / The path is made by walking"
+      }
+    },
+    {
+      "gameNumber": 2009,
+      "word": "STUCK",
+      "date": "12/19/2026",
+      "hints": {
+        "synonym": "trapped",
+        "haiku": "No movement happens / What should move is held in place / Free me if you can"
       }
     }
   ],
@@ -337,6 +337,7 @@
     "AFIRE",
     "LAYUP",
     "VROOM",
-    "TREAD"
+    "TREAD",
+    "STUCK"
   ]
 }

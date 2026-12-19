@@ -1,21 +1,21 @@
 {
   "games": [
     {
-      "gameNumber": 2008,
-      "word": "TREAD",
-      "date": "12/18/2026",
-      "hints": {
-        "synonym": "step",
-        "haiku": "Foot falls on the ground / Each impact leaves its small mark / The path is made by walking"
-      }
-    },
-    {
       "gameNumber": 2009,
       "word": "STUCK",
       "date": "12/19/2026",
       "hints": {
         "synonym": "trapped",
         "haiku": "No movement happens / What should move is held in place / Free me if you can"
+      }
+    },
+    {
+      "gameNumber": 2010,
+      "word": "NEXUS",
+      "date": "12/20/2026",
+      "hints": {
+        "synonym": "Connection",
+        "haiku": "Central linking point / Network's core established / Hub of activity"
       }
     }
   ],
@@ -338,6 +338,7 @@
     "LAYUP",
     "VROOM",
     "TREAD",
-    "STUCK"
+    "STUCK",
+    "NEXUS"
   ]
 }

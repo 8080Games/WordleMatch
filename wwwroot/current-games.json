@@ -1,21 +1,21 @@
 {
   "games": [
     {
-      "gameNumber": 2010,
-      "word": "NEXUS",
-      "date": "12/20/2026",
-      "hints": {
-        "synonym": "Connection",
-        "haiku": "Central linking point / Network's core established / Hub of activity"
-      }
-    },
-    {
       "gameNumber": 2011,
       "word": "FLUSH",
       "date": "12/21/2026",
       "hints": {
         "synonym": "blush",
         "haiku": "Heat rises to cheeks / The body betrays the heart / Pink tells the story"
+      }
+    },
+    {
+      "gameNumber": 2012,
+      "word": "DOZEN",
+      "date": "12/22/2026",
+      "hints": {
+        "synonym": "Twelve",
+        "haiku": "Eggs sit in their rows / A number neat and complete / Twelve makes a full set"
       }
     }
   ],
@@ -340,6 +340,7 @@
     "TREAD",
     "STUCK",
     "NEXUS",
-    "FLUSH"
+    "FLUSH",
+    "DOZEN"
   ]
 }

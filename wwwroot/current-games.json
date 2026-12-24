@@ -1,21 +1,21 @@
 {
   "games": [
     {
-      "gameNumber": 2013,
-      "word": "HEDGE",
-      "date": "12/23/2026",
-      "hints": {
-        "synonym": "shrub",
-        "haiku": "Green walls of the yard / Trimmed into perfect order / Nature trained to please"
-      }
-    },
-    {
       "gameNumber": 2014,
       "word": "ABODE",
       "date": "12/24/2026",
       "hints": {
         "synonym": "dwelling",
         "haiku": "Four walls hold my heart / Where memories gather dust / Home waits by the door"
+      }
+    },
+    {
+      "gameNumber": 2015,
+      "word": "SWIFT",
+      "date": "12/25/2026",
+      "hints": {
+        "synonym": "fast",
+        "haiku": "Quick beyond belief / Here and gone before you blink / Speed takes no prisoners"
       }
     }
   ],
@@ -343,6 +343,7 @@
     "FLUSH",
     "DOZEN",
     "HEDGE",
-    "ABODE"
+    "ABODE",
+    "SWIFT"
   ]
 }

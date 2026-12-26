@@ -1,21 +1,21 @@
 {
   "games": [
     {
-      "gameNumber": 2015,
-      "word": "SWIFT",
-      "date": "12/25/2026",
-      "hints": {
-        "synonym": "fast",
-        "haiku": "Quick beyond belief / Here and gone before you blink / Speed takes no prisoners"
-      }
-    },
-    {
       "gameNumber": 2016,
       "word": "REACT",
       "date": "12/26/2026",
       "hints": {
         "synonym": "Respond",
         "haiku": "Action sparks reply / Cause and effect intertwined / Nothing stands alone"
+      }
+    },
+    {
+      "gameNumber": 2017,
+      "word": "GUILT",
+      "date": "12/27/2026",
+      "hints": {
+        "synonym": "shame",
+        "haiku": "Weight that will not lift / The mind circles back to wrong / Conscience keeps its score"
       }
     }
   ],
@@ -345,6 +345,7 @@
     "HEDGE",
     "ABODE",
     "SWIFT",
-    "REACT"
+    "REACT",
+    "GUILT"
   ]
 }

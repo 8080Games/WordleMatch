@@ -1,21 +1,21 @@
 {
   "games": [
     {
-      "gameNumber": 2018,
-      "word": "SLEET",
-      "date": "12/28/2026",
-      "hints": {
-        "synonym": "ice",
-        "haiku": "Not quite rain or snow / Winter can't make up its mind / Cold either way falls"
-      }
-    },
-    {
       "gameNumber": 2019,
       "word": "IMPLY",
       "date": "12/29/2026",
       "hints": {
         "synonym": "suggest",
         "haiku": "Not said but still there / Between the lines meaning hides / Listen for the soft"
+      }
+    },
+    {
+      "gameNumber": 2020,
+      "word": "TIMID",
+      "date": "12/30/2026",
+      "hints": {
+        "synonym": "shy",
+        "haiku": "Fear holds the tongue still / The world seems too big to enter / Courage waits to grow"
       }
     }
   ],
@@ -348,6 +348,7 @@
     "REACT",
     "GUILT",
     "SLEET",
-    "IMPLY"
+    "IMPLY",
+    "TIMID"
   ]
 }

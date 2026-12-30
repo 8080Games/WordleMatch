@@ -1,21 +1,21 @@
 {
   "games": [
     {
-      "gameNumber": 2019,
-      "word": "IMPLY",
-      "date": "12/29/2026",
-      "hints": {
-        "synonym": "suggest",
-        "haiku": "Not said but still there / Between the lines meaning hides / Listen for the soft"
-      }
-    },
-    {
       "gameNumber": 2020,
       "word": "TIMID",
       "date": "12/30/2026",
       "hints": {
         "synonym": "shy",
         "haiku": "Fear holds the tongue still / The world seems too big to enter / Courage waits to grow"
+      }
+    },
+    {
+      "gameNumber": 2021,
+      "word": "SHINY",
+      "date": "12/31/2026",
+      "hints": {
+        "synonym": "bright",
+        "haiku": "Light bounces right back / The surface like a mirror / New and unscratched still"
       }
     }
   ],
@@ -349,6 +349,7 @@
     "GUILT",
     "SLEET",
     "IMPLY",
-    "TIMID"
+    "TIMID",
+    "SHINY"
   ]
 }

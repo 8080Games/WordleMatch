@@ -1,21 +1,21 @@
 {
   "games": [
     {
-      "gameNumber": 2021,
-      "word": "SHINY",
-      "date": "12/31/2026",
-      "hints": {
-        "synonym": "bright",
-        "haiku": "Light bounces right back / The surface like a mirror / New and unscratched still"
-      }
-    },
-    {
       "gameNumber": 2022,
       "word": "LYRIC",
       "date": "1/1/2027",
       "hints": {
         "synonym": "words",
         "haiku": "Sung rather than said / Meaning wrapped in melody / Poetry takes flight"
+      }
+    },
+    {
+      "gameNumber": 2023,
+      "word": "CORPS",
+      "date": "1/2/2027",
+      "hints": {
+        "synonym": "Unit",
+        "haiku": "Military body / Organized group assembled / Team with purpose formed"
       }
     }
   ],
@@ -351,6 +351,7 @@
     "IMPLY",
     "TIMID",
     "SHINY",
-    "LYRIC"
+    "LYRIC",
+    "CORPS"
   ]
 }
